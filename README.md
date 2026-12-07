@@ -1,118 +1,171 @@
-# ZIVRA dashboardprototype
 
-ZIVRA is een klikbaar dashboardprototype voor het bekijken van trainingsresultaten van CVA-patiënten. Het dashboard bevat een patiëntenoverzicht, patiëntdetails, sessiegrafieken en een gesynchroniseerde weergave van camera-, model- en VR-video.
+# ZIVRA Platform Visual Prototype
 
-## Projectstructuur
+The ZIVRA platform was developed as a proof of concept to investigate the standardised exchange and visualisation of movement data from different XR applications, and how this data can help therapists assess the quality of independently performed rehabilitation exercises.
 
-### Broncode
+This visual prototype is one of the outcomes of the ZIVRA research project (*Zelfstandig en Intensief trainen Via extended ReAlity*). It was created through an iterative human-centred design process involving therapists and rehabilitation patients, and demonstrates the platform's concepts, intended functionality and user interface. For more information about the ZIVRA research project, visit [Publinova](https://publinova.nl/project/zivra-zelfstandig-en-intensief-trainen-via-extended-reality-innovatie-in-cva-revalidatie).
 
-| Map | Uitleg |
+The prototype includes interactive examples of:
+
+- Monitoring patients and their progress, including identifying those who require additional attention.
+- Viewing training sessions, including duration, activities and achieved goals.
+- Visualising changes in Range of Motion (RoM), movement quality and training results over time.
+- Exploring compensatory movements using a movement model, external camera footage and recordings of the VR environment.
+
+The prototype uses fictional data and is intended for research and demonstration purposes only. It does not connect to live XR applications or process actual movement data and is not intended for clinical use.
+
+### View the prototype
+- Deployed clickable version on https://ictinnovaties-zorg.github.io/ZIVRA-visual-prototype/
+- Video on youtube:
+
+[![ZIVRA Platform Visual Prototype](https://img.youtube.com/vi/XA8a6SyhtuM/0.jpg)](https://www.youtube.com/watch?v=XA8a6SyhtuM)
+
+
+## Project Partners
+
+The consortium partners involved in this project are: [Adelante Zorggroep](https://www.adelantegroep.nl/), [HoloMoves](https://holomoves.nl/), [InMotion VR](https://corpusvr.com/), [Sint Maartenskliniek](https://www.maartenskliniek.nl/), [Vogellanden](https://www.vogellanden.nl/), [Windesheim University of Applied Sciences](https://www.windesheim.nl/onderzoek/lectoraten/ict-innovaties-in-de-zorg) and [Zuyd University of Applied Sciences](https://www.zuyd.nl/onderzoek/lectoraten/ondersteunende-technologie-in-de-zorg). 
+
+Additional project partners include [Ergotherapie Nederland](https://ergotherapie.nl/), [Hersenletsel.nl](https://www.hersenletsel.nl/), the [Royal Dutch Society for Physical Therapy (KNGF)](https://www.kngf.nl/) and [Revalidatie Nederland](https://www.revalidatie.nl/).
+
+The project is funded by [Regieorgaan SIA](https://www.sia-projecten.nl/project/zivra-zelfstandig-en-intensief-trainen-via-extended-reality-innovatie-in-cva-revalidatie) through the RAAK-Publiek funding programme.
+
+
+# License
+
+This project is licensed under the MIT License. You are free to use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of the software, provided that the original copyright notice and license are included. See the [LICENSE](LICENSE.md) file for the full license text.
+
+Third-party dependencies, libraries and assets included in or used by this project may be subject to separate license terms and conditions. Their respective licenses remain applicable and must be respected. An overview of third-party components and their associated licenses is provided in the [THIRD-PARTY-LICENSES](THIRD-PARTY-LICENSES.txt) file.
+A Software Bill of Materials (SBOM) is provided to document the software components and dependencies used in this project. See the [SBOM](SBOM.json) file for details.
+
+# Technologies
+
+The prototype is built using:
+
+- **React 19** – interactive user interface
+- **TypeScript** – typed application development
+- **Vinext and Vite** – application framework and build tooling
+- **CSS** – styling and responsive layouts
+- **Lucide React and Healthicons React** – icons
+- **Node.js** – runtime and development environment
+
+Additional tooling and infrastructure:
+
+- **ESLint** – code linting
+- **Node.js test runner** – automated testing
+- **GitHub Actions** – automated deployment
+- **GitHub Pages** – hosting
+- **Cloudflare Workers and Wrangler** – local development environment
+- **Drizzle ORM and Cloudflare D1** – database integration prepared for future use
+
+# Code structure
+
+| Directory | Description |
 | --- | --- |
-| `app/` | Bevat de volledige gebruikersinterface, de voorbeelddata, de pagina-opbouw en alle dashboardstijlen. |
-| `public/` | Bevat bestanden die rechtstreeks door de browser worden geladen, zoals het favicon en de drie demonstratievideo’s. |
-| `public/videos/` | Bevat het camerabeeld, het bewegingsmodel en de VR-opname die synchroon worden afgespeeld. |
-| `tests/` | Bevat controles voor de gerenderde pagina, sessiescores, dagtotalen en belangrijke interface-afspraken. |
-| `worker/` | Bevat het startpunt voor de serveromgeving en de afhandeling van afbeeldingsoptimalisatie. |
-| `db/` | Bevat de databasehelper en het Drizzle-databaseschema; de huidige dashboarddata staat nog rechtstreeks in `app/page.tsx`. |
-| `drizzle/` | Bevat metadata voor toekomstige databasewijzigingen en migraties. |
-| `examples/` | Bevat een los D1-databasevoorbeeld en maakt geen onderdeel uit van de actieve dashboardpagina. |
-| `build/` | Is momenteel leeg en bevat geen actieve applicatiecode. |
+| `app/` | Contains the complete user interface, sample data, page structure and all dashboard styles. |
+| `public/` | Contains files loaded directly by the browser, such as the favicon and the three demonstration videos. |
+| `public/videos/` | Contains the camera footage, movement model and VR recording, which are played back synchronously. |
+| `tests/` | Contains checks for the rendered page, session scores, daily totals and key interface requirements. |
+| `worker/` | Contains the entry point for the server environment and handles image optimisation. |
+| `db/` | Contains the database helper and Drizzle database schema; the current dashboard data is still defined directly in `app/page.tsx`. |
+| `drizzle/` | Contains metadata for future database changes and migrations. |
+| `examples/` | Contains a standalone D1 database example and is not part of the active dashboard page. |
+| `build/` | Currently empty and contains no active application code. |
 
-### Automatisch aangemaakte mappen
+## Automatically Generated Directories
 
-Deze mappen hoef je normaal gesproken niet handmatig aan te passen:
+These directories normally do not need to be modified manually:
 
-| Map | Uitleg |
+| Directory | Description |
 | --- | --- |
-| `node_modules/` | Geïnstalleerde npm-pakketten; wordt opnieuw aangemaakt met `npm install`. |
-| `dist/` | Productie-uitvoer van de build; wordt opnieuw aangemaakt met `npm run build`. |
-| `.vinext/` | Tijdelijke Vinext-bestanden die tijdens ontwikkelen en bouwen worden gegenereerd. |
-| `.wrangler/` | Lokale status en tijdelijke bestanden voor de Cloudflare-ontwikkelomgeving. |
-| `.git/` | Lokale Git-geschiedenis en repository-instellingen. |
+| `node_modules/` | Installed npm packages; regenerated using `npm install`. |
+| `dist/` | Production build output; regenerated using `npm run build`. |
+| `.vinext/` | Temporary Vinext files generated during development and builds. |
+| `.wrangler/` | Local state and temporary files for the Cloudflare development environment. |
+| `.git/` | Local Git history and repository settings. |
 
-## Belangrijkste bestanden
+## Key Files
 
-| Bestand | Uitleg |
+| File | Description |
 | --- | --- |
-| `app/page.tsx` | Hoofdbestand van het dashboard met patiëntdata, sessiedata, grafieken, navigatie en videosynchronisatie. |
-| `app/globals.css` | Alle kleuren, lettertypen, afmetingen, layouts, grafieken, tooltips en responsive stijlen. |
-| `app/layout.tsx` | Algemene HTML-opbouw en metadata, waaronder de paginatitel en het favicon. |
-| `public/favicon.svg` | Het paarse ZIVRA-favicon met de letter Z. |
-| `public/videos/demo-2-camera.mp4` | Normaal camerabeeld van de training. |
-| `public/videos/demo-2-model.mp4` | Animatie van het gemeten bewegingsmodel. |
-| `public/videos/demo-2-vr.mp4` | Opname van de VR-omgeving. |
-| `tests/rendered-html.test.mjs` | Controleert of het dashboard rendert en of scores, dagtotalen en grafiekdata consistent blijven. |
-| `vite.config.ts` | Configureert Vinext, de lokale ontwikkelserver en de productiebuild. |
-| `worker/index.ts` | Server-entrypoint dat verzoeken naar de Vinext-app doorstuurt. |
-| `db/index.ts` | Maakt een Drizzle-verbinding wanneer later een D1-database wordt gekoppeld. |
-| `db/schema.ts` | Definieert de databasetabellen. |
-| `drizzle.config.ts` | Configuratie voor het genereren van databasemigraties. |
-| `package.json` | Bevat de scripts, projectnaam en gebruikte dependencies. |
-| `package-lock.json` | Legt de exacte dependencyversies vast en wordt door npm bijgewerkt. |
-| `tsconfig.json` | TypeScript-instellingen en het `@/` importpad. |
-| `next.config.ts` | Basisconfiguratie voor de Next/Vinext-app. |
-| `eslint.config.mjs` | Regels voor statische codecontrole. |
-| `postcss.config.mjs` | Verwerkt de CSS tijdens ontwikkelen en bouwen. |
-| `.gitignore` | Bepaalt welke lokale en gegenereerde bestanden niet in Git terechtkomen. |
-| `.gitattributes` | Houdt regeleinden van tekstbestanden consistent binnen Git. |
+| `app/page.tsx` | Main dashboard file containing patient data, session data, charts, navigation and video synchronisation. |
+| `app/globals.css` | All colours, fonts, dimensions, layouts, charts, tooltips and responsive styles. |
+| `app/layout.tsx` | General HTML structure and metadata, including the page title and favicon. |
+| `public/favicon.svg` | The purple ZIVRA favicon featuring the letter Z. |
+| `public/videos/demo-2-camera.mp4` | Standard camera footage of the training session. |
+| `public/videos/demo-2-model.mp4` | Animation of the measured movement model. |
+| `public/videos/demo-2-vr.mp4` | Recording of the VR environment. |
+| `tests/rendered-html.test.mjs` | Checks whether the dashboard renders correctly and whether scores, daily totals and chart data remain consistent. |
+| `vite.config.ts` | Configures Vinext, the local development server and the production build. |
+| `worker/index.ts` | Server entry point that forwards requests to the Vinext application. |
+| `db/index.ts` | Creates a Drizzle connection when a D1 database is connected in the future. |
+| `db/schema.ts` | Defines the database tables. |
+| `drizzle.config.ts` | Configuration for generating database migrations. |
+| `package.json` | Contains the scripts, project name and dependencies. |
+| `package-lock.json` | Locks the exact dependency versions and is updated by npm. |
+| `tsconfig.json` | TypeScript settings and the `@/` import path. |
+| `next.config.ts` | Basic configuration for the Next/Vinext application. |
+| `eslint.config.mjs` | Rules for static code analysis. |
+| `postcss.config.mjs` | Processes CSS during development and builds. |
+| `.gitignore` | Specifies which local and generated files should not be included in Git. |
+| `.gitattributes` | Ensures consistent line endings for text files in Git. |
 
-## Waar pas je wat aan?
+## Where to Make Changes
 
-- Nieuwe patiënten, sessies of grafiekwaarden: `app/page.tsx`.
-- Kleuren, typografie, afmetingen of layout: `app/globals.css`.
-- Camerabeeld, modelvideo of VR-video vervangen: `public/videos/` en indien nodig de bestandsnamen in `MediaTriptych` in `app/page.tsx`.
-- Metadata of favicon aanpassen: `app/layout.tsx` en `public/favicon.svg`.
-- Een controle toevoegen of bestaande rekenregels bewaken: `tests/rendered-html.test.mjs`.
-- Een echte database aansluiten: `db/`, `drizzle.config.ts` en de bindings in `vite.config.ts`.
+- Add or modify patients, sessions or chart values: `app/page.tsx`.
+- Change colours, typography, dimensions or layout: `app/globals.css`.
+- Replace the camera footage, movement model or VR video: `public/videos/` and, if necessary, the filenames in `MediaTriptych` in `app/page.tsx`.
+- Change metadata or the favicon: `app/layout.tsx` and `public/favicon.svg`.
+- Add a test or verify existing calculation rules: `tests/rendered-html.test.mjs`.
+- Connect an actual database: `db/`, `drizzle.config.ts` and the bindings in `vite.config.ts`.
 
-## Lokaal starten
+## Running Locally
 
-Node.js 22.13 of nieuwer is vereist.
+Node.js 22.13 or later is required.
 
-Gebruik in Windows PowerShell:
+Using Windows PowerShell:
 
 ```powershell
 npm.cmd install
 npm.cmd run dev
 ```
 
-Gebruik in een andere terminal:
+Using another terminal:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open daarna `http://localhost:3000`.
+Then open `http://localhost:3000`.
 
-## Controleren
+## Testing
 
-Voer de build en tests uit voordat je wijzigingen oplevert:
+Run the build and tests before delivering changes:
 
 ```powershell
 npm.cmd run build
 node --test tests/rendered-html.test.mjs
 ```
 
-## Publiceren met GitHub Pages
+## Deploying with GitHub Pages
 
-Dit project wordt rechtstreeks vanuit `main` gebouwd en gepubliceerd door GitHub Actions. Kies in GitHub dus **GitHub Actions** als publicatiebron en niet **Deploy from a branch**.
+This project is built and deployed directly from `main` using GitHub Actions. In GitHub, select **GitHub Actions** as the deployment source, not **Deploy from a branch**.
 
-### Eenmalig instellen
+### Initial Setup
 
-1. Open de repository op GitHub.
-2. Ga naar **Settings** en vervolgens naar **Pages**.
-3. Kies onder **Build and deployment** bij **Source** voor **GitHub Actions**.
-4. Controleer of de branch `main` de volgende bestanden bevat:
-   - `.github/workflows/deploy-pages.yml` voor het bouwen en publiceren;
-   - `next.config.ts` met de instellingen voor een statische export en het repositorypad `/ZIVRA-visual-prototype`.
-5. Laat de workflow een eerste keer uitvoeren door naar `main` te pushen of start hem handmatig via **Actions**.
+1. Open the repository on GitHub.
+2. Go to **Settings**, then **Pages**.
+3. Under **Build and deployment**, select **GitHub Actions** as the **Source**.
+4. Make sure the `main` branch contains the following files:
+   - `.github/workflows/deploy-pages.yml` for building and deploying the application;
+   - `next.config.ts` with the static export settings and the repository path `/ZIVRA-visual-prototype`.
+5. Trigger the workflow for the first time by pushing to `main` or starting it manually via **Actions**.
 
-Meer uitleg staat in de officiële GitHub-documentatie over [het instellen van een publicatiebron](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) en [het publiceren met een aangepaste workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+For more information, see the official GitHub documentation on [configuring a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [publishing with a custom workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-### Nieuwe wijzigingen online zetten
+### Publishing New Changes
 
-1. Rond het werk af op de branch `main` en controleer het project lokaal:
+1. Finish your work on the `main` branch and verify the project locally:
 
    ```powershell
    npm.cmd install
@@ -120,28 +173,45 @@ Meer uitleg staat in de officiële GitHub-documentatie over [het instellen van e
    node --test tests/rendered-html.test.mjs
    ```
 
-2. Commit en push de wijzigingen naar `main`:
+2. Commit and push your changes to `main`:
 
    ```powershell
    git status
    git add .
-   git commit -m "Beschrijf hier de wijziging"
+   git commit -m "Describe the change here"
    git push origin main
    ```
 
-3. De push naar `main` start automatisch de workflow **Publiceer ZIVRA op GitHub Pages**. Open het tabblad **Actions** om de voortgang te volgen. De publicatie is gereed zodra de workflow groen is.
-4. Open daarna [https://lckssng.github.io/ZIVRA-visual-prototype/](https://lckssng.github.io/ZIVRA-visual-prototype/). Het kan na een geslaagde workflow nog kort duren voordat de nieuwste versie zichtbaar is.
+3. Pushing to `main` automatically triggers the **Deploy ZIVRA to GitHub Pages** workflow. Open the **Actions** tab to monitor its progress. Deployment is complete once the workflow turns green.
+4. Then open https://ictinnovaties-zorg.github.io/ZIVRA-visual-prototype/. It may take a short while after a successful workflow for the latest version to become visible.
 
-### Workflow handmatig starten
+### Manually Starting the Workflow
 
-Open **Actions**, kies **Publiceer ZIVRA op GitHub Pages**, klik op **Run workflow**, selecteer de branch `main` en bevestig met **Run workflow**.
+Open **Actions**, select **Deploy ZIVRA to GitHub Pages**, click **Run workflow**, select the `main` branch and confirm by clicking **Run workflow** again.
 
-### Problemen oplossen
+### Troubleshooting
 
-- Controleer bij een rode workflow in **Actions** welke stap is mislukt en open daar de foutmelding.
-- Geeft `npm ci` een fout over `package-lock.json`, voer dan op `main` `npm.cmd install` uit en commit ook het aangepaste lockbestand.
-- Ontbreken de video’s online, controleer dan of de bestanden in `public/videos/` door Git worden gevolgd.
-- Is de pagina leeg, ongestyled of geeft hij een 404, controleer dan of **Source** nog op **GitHub Actions** staat en of de GitHub Pages-instellingen in `next.config.ts` behouden zijn.
-- Verschijnt de README in plaats van de applicatie, dan staat **Source** waarschijnlijk op **Deploy from a branch**. Verander dit naar **GitHub Actions** en voer de workflow opnieuw uit.
+- If a workflow fails (red status), check which step failed under **Actions** and open the corresponding error message.
+- If `npm ci` reports an error involving `package-lock.json`, run `npm.cmd install` on `main` and commit the updated lock file as well.
+- If the videos are missing online, check whether the files in `public/videos/` are tracked by Git.
+- If the page is blank, unstyled or returns a 404, check that **Source** is still set to **GitHub Actions** and that the GitHub Pages settings in `next.config.ts` have been preserved.
+- If the README appears instead of the application, **Source** is probably set to **Deploy from a branch**. Change this to **GitHub Actions** and run the workflow again.
 
-De interface is primair ontworpen voor een desktopscherm. Alle patiëntgegevens zijn fictief en worden uitsluitend voor demonstratie en gebruikerstests gebruikt.
+# Acknowledgements
+
+The development of this visual prototype was made possible through the contributions of [Luca Kessing](https://github.com/lckssng), Bachelor IT Student at Zuyd University of Applied Sciences.
+
+We also thank all participating therapists, rehabilitation patients and project partners for their valuable input and feedback throughout the design and development process.
+
+# Contributing
+
+Contributions, suggestions and improvements are welcome. If you would like to contribute to this project, please open an issue to discuss proposed changes before submitting a pull request.
+
+Please ensure that contributions:
+- Are relevant to the purpose and scope of the ZIVRA platform.
+- Include appropriate documentation where necessary.
+- Do not introduce personal or identifiable patient data.
+- Respect the licenses of third-party dependencies and assets.
+
+By submitting a contribution, you agree that it may be distributed under the project's MIT License.
+

@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Research group IT Innovations in Healthcare
+Copyright (c) 2026 ZIVRA project consortium
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

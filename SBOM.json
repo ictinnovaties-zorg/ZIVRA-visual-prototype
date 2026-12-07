@@ -1,0 +1,1008 @@
+{
+	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"bomFormat": "CycloneDX",
+	"specVersion": "1.6",
+	"serialNumber": "urn:uuid:0dcd4c4d-f76e-4000-bf5b-c9ddd96cc8a9",
+	"version": 1,
+	"metadata": {
+		"timestamp": "2026-10-08T14:16:18Z",
+		"tools": {
+			"components": [
+				{
+					"type": "application",
+					"author": "Snyk",
+					"name": "snyk-cli",
+					"version": "1.1308.0"
+				}
+			],
+			"services": [
+				{
+					"provider": {
+						"name": "Snyk"
+					},
+					"name": "SBOM Export API",
+					"version": "v1.132.2-1-gcdf82d6"
+				}
+			]
+		},
+		"component": {
+			"bom-ref": "1-zivra-dashboard-prototype@0.1.0",
+			"type": "application",
+			"name": "zivra-dashboard-prototype",
+			"version": "0.1.0",
+			"purl": "pkg:npm/zivra-dashboard-prototype@0.1.0"
+		}
+	},
+	"components": [
+		{
+			"bom-ref": "2-drizzle-orm@0.45.2",
+			"type": "library",
+			"name": "drizzle-orm",
+			"version": "0.45.2",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/drizzle-orm@0.45.2"
+		},
+		{
+			"bom-ref": "3-healthicons-react@3.5.0",
+			"type": "library",
+			"name": "healthicons-react",
+			"version": "3.5.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/healthicons-react@3.5.0"
+		},
+		{
+			"bom-ref": "4-lucide-react@1.33.0",
+			"type": "library",
+			"name": "lucide-react",
+			"version": "1.33.0",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/lucide-react@1.33.0"
+		},
+		{
+			"bom-ref": "5-next@16.2.6",
+			"type": "library",
+			"name": "next",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/next@16.2.6"
+		},
+		{
+			"bom-ref": "6-@next/env@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/env",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/env@16.2.6"
+		},
+		{
+			"bom-ref": "7-@swc/helpers@0.5.15",
+			"type": "library",
+			"group": "@swc",
+			"name": "@swc/helpers",
+			"version": "0.5.15",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40swc/helpers@0.5.15"
+		},
+		{
+			"bom-ref": "8-tslib@2.8.1",
+			"type": "library",
+			"name": "tslib",
+			"version": "2.8.1",
+			"licenses": [
+				{
+					"expression": "0BSD"
+				}
+			],
+			"purl": "pkg:npm/tslib@2.8.1"
+		},
+		{
+			"bom-ref": "9-baseline-browser-mapping@2.10.30",
+			"type": "library",
+			"name": "baseline-browser-mapping",
+			"version": "2.10.30",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/baseline-browser-mapping@2.10.30"
+		},
+		{
+			"bom-ref": "10-caniuse-lite@1.0.30001793",
+			"type": "library",
+			"name": "caniuse-lite",
+			"version": "1.0.30001793",
+			"licenses": [
+				{
+					"expression": "CC-BY-4.0"
+				}
+			],
+			"purl": "pkg:npm/caniuse-lite@1.0.30001793"
+		},
+		{
+			"bom-ref": "11-postcss@8.4.31",
+			"type": "library",
+			"name": "postcss",
+			"version": "8.4.31",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/postcss@8.4.31"
+		},
+		{
+			"bom-ref": "12-nanoid@3.3.12",
+			"type": "library",
+			"name": "nanoid",
+			"version": "3.3.12",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/nanoid@3.3.12"
+		},
+		{
+			"bom-ref": "13-picocolors@1.1.1",
+			"type": "library",
+			"name": "picocolors",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/picocolors@1.1.1"
+		},
+		{
+			"bom-ref": "14-source-map-js@1.2.1",
+			"type": "library",
+			"name": "source-map-js",
+			"version": "1.2.1",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/source-map-js@1.2.1"
+		},
+		{
+			"bom-ref": "15-styled-jsx@5.1.6",
+			"type": "library",
+			"name": "styled-jsx",
+			"version": "5.1.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/styled-jsx@5.1.6"
+		},
+		{
+			"bom-ref": "16-client-only@0.0.1",
+			"type": "library",
+			"name": "client-only",
+			"version": "0.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/client-only@0.0.1"
+		},
+		{
+			"bom-ref": "17-@next/swc-darwin-arm64@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-darwin-arm64",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-darwin-arm64@16.2.6"
+		},
+		{
+			"bom-ref": "18-@next/swc-darwin-x64@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-darwin-x64",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-darwin-x64@16.2.6"
+		},
+		{
+			"bom-ref": "19-@next/swc-linux-arm64-gnu@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-linux-arm64-gnu",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-linux-arm64-gnu@16.2.6"
+		},
+		{
+			"bom-ref": "20-@next/swc-linux-arm64-musl@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-linux-arm64-musl",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-linux-arm64-musl@16.2.6"
+		},
+		{
+			"bom-ref": "21-@next/swc-linux-x64-gnu@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-linux-x64-gnu",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.2.6"
+		},
+		{
+			"bom-ref": "22-@next/swc-linux-x64-musl@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-linux-x64-musl",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-linux-x64-musl@16.2.6"
+		},
+		{
+			"bom-ref": "23-@next/swc-win32-arm64-msvc@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-win32-arm64-msvc",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-win32-arm64-msvc@16.2.6"
+		},
+		{
+			"bom-ref": "24-@next/swc-win32-x64-msvc@16.2.6",
+			"type": "library",
+			"group": "@next",
+			"name": "@next/swc-win32-x64-msvc",
+			"version": "16.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40next/swc-win32-x64-msvc@16.2.6"
+		},
+		{
+			"bom-ref": "25-sharp@0.34.5",
+			"type": "library",
+			"name": "sharp",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/sharp@0.34.5"
+		},
+		{
+			"bom-ref": "26-@img/colour@1.1.0",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/colour",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40img/colour@1.1.0"
+		},
+		{
+			"bom-ref": "27-detect-libc@2.1.2",
+			"type": "library",
+			"name": "detect-libc",
+			"version": "2.1.2",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/detect-libc@2.1.2"
+		},
+		{
+			"bom-ref": "28-semver@7.8.0",
+			"type": "library",
+			"name": "semver",
+			"version": "7.8.0",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/semver@7.8.0"
+		},
+		{
+			"bom-ref": "29-@img/sharp-darwin-arm64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-darwin-arm64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-darwin-arm64@0.34.5"
+		},
+		{
+			"bom-ref": "30-@img/sharp-libvips-darwin-arm64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-darwin-arm64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-darwin-arm64@1.2.4"
+		},
+		{
+			"bom-ref": "31-@img/sharp-darwin-x64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-darwin-x64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-darwin-x64@0.34.5"
+		},
+		{
+			"bom-ref": "32-@img/sharp-libvips-darwin-x64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-darwin-x64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-darwin-x64@1.2.4"
+		},
+		{
+			"bom-ref": "33-@img/sharp-libvips-linux-arm@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-arm",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-arm@1.2.4"
+		},
+		{
+			"bom-ref": "34-@img/sharp-libvips-linux-arm64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-arm64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-arm64@1.2.4"
+		},
+		{
+			"bom-ref": "35-@img/sharp-libvips-linux-ppc64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-ppc64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-ppc64@1.2.4"
+		},
+		{
+			"bom-ref": "36-@img/sharp-libvips-linux-riscv64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-riscv64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-riscv64@1.2.4"
+		},
+		{
+			"bom-ref": "37-@img/sharp-libvips-linux-s390x@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-s390x",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-s390x@1.2.4"
+		},
+		{
+			"bom-ref": "38-@img/sharp-libvips-linux-x64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linux-x64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.2.4"
+		},
+		{
+			"bom-ref": "39-@img/sharp-libvips-linuxmusl-arm64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linuxmusl-arm64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-arm64@1.2.4"
+		},
+		{
+			"bom-ref": "40-@img/sharp-libvips-linuxmusl-x64@1.2.4",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-libvips-linuxmusl-x64",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "LGPL-3.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-x64@1.2.4"
+		},
+		{
+			"bom-ref": "41-@img/sharp-linux-arm@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-arm",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-arm@0.34.5"
+		},
+		{
+			"bom-ref": "42-@img/sharp-linux-arm64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-arm64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-arm64@0.34.5"
+		},
+		{
+			"bom-ref": "43-@img/sharp-linux-ppc64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-ppc64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-ppc64@0.34.5"
+		},
+		{
+			"bom-ref": "44-@img/sharp-linux-riscv64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-riscv64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-riscv64@0.34.5"
+		},
+		{
+			"bom-ref": "45-@img/sharp-linux-s390x@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-s390x",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-s390x@0.34.5"
+		},
+		{
+			"bom-ref": "46-@img/sharp-linux-x64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linux-x64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linux-x64@0.34.5"
+		},
+		{
+			"bom-ref": "47-@img/sharp-linuxmusl-arm64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linuxmusl-arm64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linuxmusl-arm64@0.34.5"
+		},
+		{
+			"bom-ref": "48-@img/sharp-linuxmusl-x64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-linuxmusl-x64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-linuxmusl-x64@0.34.5"
+		},
+		{
+			"bom-ref": "49-@img/sharp-wasm32@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-wasm32",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "(Apache-2.0 AND LGPL-3.0-or-later AND MIT)"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-wasm32@0.34.5"
+		},
+		{
+			"bom-ref": "50-@emnapi/runtime@1.10.0",
+			"type": "library",
+			"group": "@emnapi",
+			"name": "@emnapi/runtime",
+			"version": "1.10.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emnapi/runtime@1.10.0"
+		},
+		{
+			"bom-ref": "51-@img/sharp-win32-arm64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-win32-arm64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "(Apache-2.0 AND LGPL-3.0-or-later)"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-win32-arm64@0.34.5"
+		},
+		{
+			"bom-ref": "52-@img/sharp-win32-ia32@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-win32-ia32",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "(Apache-2.0 AND LGPL-3.0-or-later)"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-win32-ia32@0.34.5"
+		},
+		{
+			"bom-ref": "53-@img/sharp-win32-x64@0.34.5",
+			"type": "library",
+			"group": "@img",
+			"name": "@img/sharp-win32-x64",
+			"version": "0.34.5",
+			"licenses": [
+				{
+					"expression": "(Apache-2.0 AND LGPL-3.0-or-later)"
+				}
+			],
+			"purl": "pkg:npm/%40img/sharp-win32-x64@0.34.5"
+		},
+		{
+			"bom-ref": "54-react@19.2.6",
+			"type": "library",
+			"name": "react",
+			"version": "19.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react@19.2.6"
+		},
+		{
+			"bom-ref": "55-react-dom@19.2.6",
+			"type": "library",
+			"name": "react-dom",
+			"version": "19.2.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-dom@19.2.6"
+		},
+		{
+			"bom-ref": "56-scheduler@0.27.0",
+			"type": "library",
+			"name": "scheduler",
+			"version": "0.27.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/scheduler@0.27.0"
+		}
+	],
+	"dependencies": [
+		{
+			"ref": "1-zivra-dashboard-prototype@0.1.0",
+			"dependsOn": [
+				"2-drizzle-orm@0.45.2",
+				"3-healthicons-react@3.5.0",
+				"4-lucide-react@1.33.0",
+				"5-next@16.2.6",
+				"54-react@19.2.6",
+				"55-react-dom@19.2.6"
+			]
+		},
+		{
+			"ref": "2-drizzle-orm@0.45.2"
+		},
+		{
+			"ref": "3-healthicons-react@3.5.0"
+		},
+		{
+			"ref": "4-lucide-react@1.33.0"
+		},
+		{
+			"ref": "5-next@16.2.6",
+			"dependsOn": [
+				"6-@next/env@16.2.6",
+				"7-@swc/helpers@0.5.15",
+				"9-baseline-browser-mapping@2.10.30",
+				"10-caniuse-lite@1.0.30001793",
+				"11-postcss@8.4.31",
+				"15-styled-jsx@5.1.6",
+				"17-@next/swc-darwin-arm64@16.2.6",
+				"18-@next/swc-darwin-x64@16.2.6",
+				"19-@next/swc-linux-arm64-gnu@16.2.6",
+				"20-@next/swc-linux-arm64-musl@16.2.6",
+				"21-@next/swc-linux-x64-gnu@16.2.6",
+				"22-@next/swc-linux-x64-musl@16.2.6",
+				"23-@next/swc-win32-arm64-msvc@16.2.6",
+				"24-@next/swc-win32-x64-msvc@16.2.6",
+				"25-sharp@0.34.5"
+			]
+		},
+		{
+			"ref": "6-@next/env@16.2.6"
+		},
+		{
+			"ref": "7-@swc/helpers@0.5.15",
+			"dependsOn": [
+				"8-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "8-tslib@2.8.1"
+		},
+		{
+			"ref": "9-baseline-browser-mapping@2.10.30"
+		},
+		{
+			"ref": "10-caniuse-lite@1.0.30001793"
+		},
+		{
+			"ref": "11-postcss@8.4.31",
+			"dependsOn": [
+				"12-nanoid@3.3.12",
+				"13-picocolors@1.1.1",
+				"14-source-map-js@1.2.1"
+			]
+		},
+		{
+			"ref": "12-nanoid@3.3.12"
+		},
+		{
+			"ref": "13-picocolors@1.1.1"
+		},
+		{
+			"ref": "14-source-map-js@1.2.1"
+		},
+		{
+			"ref": "15-styled-jsx@5.1.6",
+			"dependsOn": [
+				"16-client-only@0.0.1"
+			]
+		},
+		{
+			"ref": "16-client-only@0.0.1"
+		},
+		{
+			"ref": "17-@next/swc-darwin-arm64@16.2.6"
+		},
+		{
+			"ref": "18-@next/swc-darwin-x64@16.2.6"
+		},
+		{
+			"ref": "19-@next/swc-linux-arm64-gnu@16.2.6"
+		},
+		{
+			"ref": "20-@next/swc-linux-arm64-musl@16.2.6"
+		},
+		{
+			"ref": "21-@next/swc-linux-x64-gnu@16.2.6"
+		},
+		{
+			"ref": "22-@next/swc-linux-x64-musl@16.2.6"
+		},
+		{
+			"ref": "23-@next/swc-win32-arm64-msvc@16.2.6"
+		},
+		{
+			"ref": "24-@next/swc-win32-x64-msvc@16.2.6"
+		},
+		{
+			"ref": "25-sharp@0.34.5",
+			"dependsOn": [
+				"26-@img/colour@1.1.0",
+				"27-detect-libc@2.1.2",
+				"28-semver@7.8.0",
+				"29-@img/sharp-darwin-arm64@0.34.5",
+				"31-@img/sharp-darwin-x64@0.34.5",
+				"30-@img/sharp-libvips-darwin-arm64@1.2.4",
+				"32-@img/sharp-libvips-darwin-x64@1.2.4",
+				"33-@img/sharp-libvips-linux-arm@1.2.4",
+				"34-@img/sharp-libvips-linux-arm64@1.2.4",
+				"35-@img/sharp-libvips-linux-ppc64@1.2.4",
+				"36-@img/sharp-libvips-linux-riscv64@1.2.4",
+				"37-@img/sharp-libvips-linux-s390x@1.2.4",
+				"38-@img/sharp-libvips-linux-x64@1.2.4",
+				"39-@img/sharp-libvips-linuxmusl-arm64@1.2.4",
+				"40-@img/sharp-libvips-linuxmusl-x64@1.2.4",
+				"41-@img/sharp-linux-arm@0.34.5",
+				"42-@img/sharp-linux-arm64@0.34.5",
+				"43-@img/sharp-linux-ppc64@0.34.5",
+				"44-@img/sharp-linux-riscv64@0.34.5",
+				"45-@img/sharp-linux-s390x@0.34.5",
+				"46-@img/sharp-linux-x64@0.34.5",
+				"47-@img/sharp-linuxmusl-arm64@0.34.5",
+				"48-@img/sharp-linuxmusl-x64@0.34.5",
+				"49-@img/sharp-wasm32@0.34.5",
+				"51-@img/sharp-win32-arm64@0.34.5",
+				"52-@img/sharp-win32-ia32@0.34.5",
+				"53-@img/sharp-win32-x64@0.34.5"
+			]
+		},
+		{
+			"ref": "26-@img/colour@1.1.0"
+		},
+		{
+			"ref": "27-detect-libc@2.1.2"
+		},
+		{
+			"ref": "28-semver@7.8.0"
+		},
+		{
+			"ref": "29-@img/sharp-darwin-arm64@0.34.5",
+			"dependsOn": [
+				"30-@img/sharp-libvips-darwin-arm64@1.2.4"
+			]
+		},
+		{
+			"ref": "30-@img/sharp-libvips-darwin-arm64@1.2.4"
+		},
+		{
+			"ref": "31-@img/sharp-darwin-x64@0.34.5",
+			"dependsOn": [
+				"32-@img/sharp-libvips-darwin-x64@1.2.4"
+			]
+		},
+		{
+			"ref": "32-@img/sharp-libvips-darwin-x64@1.2.4"
+		},
+		{
+			"ref": "33-@img/sharp-libvips-linux-arm@1.2.4"
+		},
+		{
+			"ref": "34-@img/sharp-libvips-linux-arm64@1.2.4"
+		},
+		{
+			"ref": "35-@img/sharp-libvips-linux-ppc64@1.2.4"
+		},
+		{
+			"ref": "36-@img/sharp-libvips-linux-riscv64@1.2.4"
+		},
+		{
+			"ref": "37-@img/sharp-libvips-linux-s390x@1.2.4"
+		},
+		{
+			"ref": "38-@img/sharp-libvips-linux-x64@1.2.4"
+		},
+		{
+			"ref": "39-@img/sharp-libvips-linuxmusl-arm64@1.2.4"
+		},
+		{
+			"ref": "40-@img/sharp-libvips-linuxmusl-x64@1.2.4"
+		},
+		{
+			"ref": "41-@img/sharp-linux-arm@0.34.5",
+			"dependsOn": [
+				"33-@img/sharp-libvips-linux-arm@1.2.4"
+			]
+		},
+		{
+			"ref": "42-@img/sharp-linux-arm64@0.34.5",
+			"dependsOn": [
+				"34-@img/sharp-libvips-linux-arm64@1.2.4"
+			]
+		},
+		{
+			"ref": "43-@img/sharp-linux-ppc64@0.34.5",
+			"dependsOn": [
+				"35-@img/sharp-libvips-linux-ppc64@1.2.4"
+			]
+		},
+		{
+			"ref": "44-@img/sharp-linux-riscv64@0.34.5",
+			"dependsOn": [
+				"36-@img/sharp-libvips-linux-riscv64@1.2.4"
+			]
+		},
+		{
+			"ref": "45-@img/sharp-linux-s390x@0.34.5",
+			"dependsOn": [
+				"37-@img/sharp-libvips-linux-s390x@1.2.4"
+			]
+		},
+		{
+			"ref": "46-@img/sharp-linux-x64@0.34.5",
+			"dependsOn": [
+				"38-@img/sharp-libvips-linux-x64@1.2.4"
+			]
+		},
+		{
+			"ref": "47-@img/sharp-linuxmusl-arm64@0.34.5",
+			"dependsOn": [
+				"39-@img/sharp-libvips-linuxmusl-arm64@1.2.4"
+			]
+		},
+		{
+			"ref": "48-@img/sharp-linuxmusl-x64@0.34.5",
+			"dependsOn": [
+				"40-@img/sharp-libvips-linuxmusl-x64@1.2.4"
+			]
+		},
+		{
+			"ref": "49-@img/sharp-wasm32@0.34.5",
+			"dependsOn": [
+				"50-@emnapi/runtime@1.10.0"
+			]
+		},
+		{
+			"ref": "50-@emnapi/runtime@1.10.0",
+			"dependsOn": [
+				"8-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "51-@img/sharp-win32-arm64@0.34.5"
+		},
+		{
+			"ref": "52-@img/sharp-win32-ia32@0.34.5"
+		},
+		{
+			"ref": "53-@img/sharp-win32-x64@0.34.5"
+		},
+		{
+			"ref": "54-react@19.2.6"
+		},
+		{
+			"ref": "55-react-dom@19.2.6",
+			"dependsOn": [
+				"56-scheduler@0.27.0"
+			]
+		},
+		{
+			"ref": "56-scheduler@0.27.0"
+		}
+	]
+}
